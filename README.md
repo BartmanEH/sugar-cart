@@ -12,5 +12,5 @@ glebecakes.com, once that domain moves to GitHub Pages), with a link from the ca
 - `photos/`: the porch cart and craft fair photos (from the cart's Instagram, 640 px) and four food photos Bart sent
   2026-12-20 (900 px), camera data removed. Originals of Bart's: OneDrive `Personal/Family/Alanna/website/cart photos/`. `og.jpg`: link preview.
 
-State (2026-12-20): online at https://bartmaneh.github.io/sugar-cart/ (GitHub Pages from `main`). cart.glebecakes.com
-follows once glebecakes.com moves: add a CNAME file here and a DNS entry at Automattic.
+State (2026-12-20): live at https://cart.glebecakes.com/ (GitHub Pages from `main`, `CNAME` file; DNS CNAME cart ->
+bartmaneh.github.io at WordPress.com). bartmaneh.github.io/sugar-cart/ forwards there.
