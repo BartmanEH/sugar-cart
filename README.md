@@ -1,6 +1,6 @@
 # The Sugar Cart
 
-A one-page teaser for Alanna's porch cart (cookies and treats, 1915 Illinois Ave, Ottawa). Daily updates live on
+A one-page teaser for Alanna's porch cart (cookies and treats, 1915 Illinois Ave, Ottawa). Updates (what's on the cart, and when; not every day) live on
 Instagram (@the.sugar.cart.ottawa) and the Sugar Facebook page (facebook.com/sugarcakesbyalanna). This page is a
 placeholder whose job is to send people there (Bart, 2026-12-20): those two are its main buttons.
 Hand-written HTML/CSS, no build step. Planned address: https://cart.glebecakes.com/ (a free sub-address of
