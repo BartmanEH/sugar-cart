@@ -1,0 +1,15 @@
+# The Sugar Cart
+
+A one-page teaser for Alanna's porch cart (cookies and treats, 1915 Illinois Ave, Ottawa). Daily updates live on
+Instagram (@the.sugar.cart.ottawa) and the Sugar Facebook page (facebook.com/sugarcakesbyalanna). This page is a
+placeholder whose job is to send people there (Bart, 2026-12-20): those two are its main buttons.
+Hand-written HTML/CSS, no build step. Planned address: https://cart.glebecakes.com/ (a free sub-address of
+glebecakes.com, once that domain moves to GitHub Pages), with a link from the cake site.
+
+- `cart.svg`: the badge. The cart drawing is Alanna's `cart_logo.svg` (source: ~/Documents/Alanna/Cart/
+  "cart ChatGPT (better)", copy in `photos/cart-source.svg`); the scalloped pink ring follows the Instagram picture.
+  `cart.png` is a 512 px copy for Google.
+- `photos/`: 5 photos taken from the cart's Instagram on 2026-12-20 (640 px), camera data removed. `og.jpg`: link preview.
+
+State (2026-12-20): online at https://bartmaneh.github.io/sugar-cart/ (GitHub Pages from `main`). cart.glebecakes.com
+follows once glebecakes.com moves: add a CNAME file here and a DNS entry at Automattic.

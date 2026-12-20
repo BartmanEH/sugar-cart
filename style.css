@@ -1,0 +1,51 @@
+/* The Sugar Cart: red, pink and cream from the cart's Instagram picture. All colours live here. */
+:root{
+  --page:#fef5f6;--band:#fedce2;--card:#fff;--ink:#3a0d15;--soft:#6e3a44;--line:#e67684;
+  --accent:#cc2b42;--on-accent:#fff;color-scheme:light}
+[data-theme=dark]{
+  --page:#1a0c0f;--band:#2a1217;--card:#351820;--ink:#fde9ec;--soft:#e0b3bb;--line:#8a4552;
+  --accent:#ff8a9b;--on-accent:#1a0c0f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1{font:600 clamp(2.6rem,7vw,4.6rem)/1.02 Fredoka,system-ui,sans-serif;margin:0 0 18px;color:var(--accent)}
+a{color:var(--accent)}
+.top{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:600 1.35rem Fredoka,system-ui,sans-serif}
+.switch{position:relative;flex:none;display:flex;align-items:center;justify-content:space-between;width:72px;height:40px;padding:0 10px;border:1px solid var(--line);border-radius:20px;background:var(--band);color:var(--ink);cursor:pointer}
+.switch svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;z-index:1}
+.knob{position:absolute;top:3px;left:3px;width:32px;height:32px;border-radius:50%;background:var(--card);box-shadow:0 1px 3px #0005;transition:transform .25s}
+[data-theme=dark] .knob{transform:translateX(32px);background:#5a2733}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-block:32px 56px}
+.lead{font-size:1.2rem;color:var(--soft);margin:0 0 22px;max-width:34ch}
+.facts{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:10px}
+.facts li{padding-left:28px;position:relative}
+.facts li::before{content:"";position:absolute;left:4px;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--line)}
+.follow{padding:20px 24px;border-radius:16px;background:var(--band)}
+.follow p{margin:0 0 14px;font-size:1.1rem}
+.btn svg{width:20px;height:20px;margin-right:10px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.btn .dot{fill:currentColor;stroke:none}
+.addr{margin:18px 0 0;color:var(--soft)}.addr strong{color:var(--ink)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;border:1px solid var(--accent);border-radius:24px;background:var(--accent);color:var(--on-accent);font:600 1rem Figtree,system-ui,sans-serif;text-decoration:none;text-align:center}
+.btn.ghost{background:transparent;color:var(--accent)}
+.cart-photo{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:56px}
+.strip img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.band{background:var(--band)}
+.cake{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:28px}
+.cake p{margin:0;font-size:1.1rem}.cake .btn{flex:none;min-width:180px}
+.foot{display:flex;justify-content:space-between;gap:16px;padding-block:28px;font-size:.95rem;color:var(--soft)}
+.foot p{margin:0}.foot p+p{display:flex;gap:18px}
+@media (max-width:760px){
+  .wrap{width:calc(100% - 40px)}
+  .hero{grid-template-columns:1fr;gap:28px;padding-top:12px}
+  /* Text and the Instagram/Facebook buttons first on a phone; the photo follows. */
+  .cart-photo{aspect-ratio:4/3}
+  .actions{grid-template-columns:1fr}
+  .strip{grid-template-columns:repeat(2,1fr);gap:12px;padding-bottom:40px}
+  .cake{flex-direction:column;align-items:stretch;text-align:center}
+  .foot{flex-direction:column;align-items:center;text-align:center}
+  .foot p+p{flex-wrap:wrap;justify-content:center}
+}
